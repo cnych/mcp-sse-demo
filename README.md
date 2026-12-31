@@ -2,6 +2,8 @@
 
 # 开发 SSE 类型的 MCP 服务
 
+> 🚀 **2026 生产级远程 MCP 实战参考（Streamable HTTP + OAuth 2.1）**：最新 MCP 规范已全面演进至远程 Streamable HTTP 与浏览器 OAuth 2.1 免配 Key 授权。如果你想直接体验或参考现网生产级远程多模态 MCP 服务，可查看 [**APIPod Remote MCP**](https://www.apipod.ai/agent?utm_source=github&utm_medium=readme&utm_campaign=mcp-sse-demo)（插件清单仓库 [`geniuspath/apipod-agent-plugins`](https://github.com/geniuspath/apipod-agent-plugins)，支持 Claude / Claude Code / Cursor / ChatGPT / Codex 一键生图、生视频与音频，首次 OAuth 授权赠 **$0.20 免费体验金**）。
+
 [MCP](https://www.claudemcp.com/) 支持两种通信传输方法：`STDIO`（标准输入/输出）或 `SSE`（服务器推送事件），两者都使用 `JSON-RPC 2.0` 进行消息格式化。`STDIO` 用于本地集成，而 `SSE` 用于基于网络的通信。
 
 比如我们想直接在命令行中使用 MCP 服务，那么我们可以使用 `STDIO` 传输方法，如果我们要在 Web 页面中使用 MCP 服务，那么我们可以使用 `SSE` 传输方法。
